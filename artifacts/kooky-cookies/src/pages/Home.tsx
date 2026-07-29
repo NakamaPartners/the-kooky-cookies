@@ -25,14 +25,14 @@ export default function Home() {
   return (
     <div className="w-full overflow-hidden">
       {/* Hero Section */}
-      <section className="relative min-h-[90vh] flex items-center pt-20 pb-32 overflow-hidden bg-background">
-        <div className="absolute inset-0 z-0 opacity-40 mix-blend-multiply pointer-events-none">
-          <div className="absolute top-0 left-0 w-full h-full bg-[radial-gradient(circle_at_0%_0%,_var(--primary)_0%,_transparent_50%)]" />
-          <div className="absolute bottom-0 right-0 w-full h-full bg-[radial-gradient(circle_at_100%_100%,_var(--secondary)_0%,_transparent_50%)]" />
+      <section className="relative flex items-center pt-14 pb-10 sm:pt-20 sm:pb-20 md:pb-32 overflow-hidden bg-primary/10">
+        <div className="absolute inset-0 z-0 pointer-events-none">
+          <div className="absolute top-0 left-0 w-full h-full bg-[radial-gradient(circle_at_0%_0%,_hsl(171_56%_67%_/_0.35)_0%,_transparent_55%)]" />
+          <div className="absolute bottom-0 right-0 w-full h-full bg-[radial-gradient(circle_at_100%_100%,_hsl(32_60%_51%_/_0.12)_0%,_transparent_50%)]" />
         </div>
         
         <div className="container mx-auto px-4 relative z-10">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
             <motion.div 
               initial="hidden"
               animate="visible"
@@ -46,7 +46,7 @@ export default function Home() {
               </motion.div>
               <motion.h1 
                 variants={fadeInUp}
-                className="text-5xl md:text-7xl font-bold text-foreground leading-[1.1] mb-6"
+                className="text-4xl sm:text-5xl md:text-7xl font-bold text-foreground leading-[1.1] mb-4 sm:mb-6"
               >
                 A cookie shop where <span className="text-secondary italic">gluten-free</span> isn't the backup plan.
               </motion.h1>
@@ -69,7 +69,7 @@ export default function Home() {
                 </Button>
               </motion.div>
               
-              <motion.div variants={fadeInUp} className="mt-10 flex items-center gap-4 text-sm font-medium text-foreground/70">
+              <motion.div variants={fadeInUp} className="mt-6 sm:mt-10 flex items-center gap-4 text-sm font-medium text-foreground/70">
                 <div className="flex -space-x-2">
                   {[1, 2, 3, 4].map((i) => (
                     <div key={i} className="w-10 h-10 rounded-full border-2 border-background bg-muted flex items-center justify-center overflow-hidden">
@@ -96,7 +96,7 @@ export default function Home() {
                 className="relative z-10 w-full h-auto object-cover rounded-[3rem] shadow-2xl border-8 border-background"
               />
               {/* Floating Badge */}
-              <div className="absolute -bottom-6 -left-6 z-20 bg-background p-4 rounded-2xl shadow-xl border border-border rotate-3 animate-[bounce_4s_infinite]">
+              <div className="hidden sm:block absolute -bottom-6 -left-6 z-20 bg-background p-4 rounded-2xl shadow-xl border border-border rotate-3 animate-[bounce_4s_infinite]">
                 <p className="font-display text-xl text-primary font-bold">100% GF Options</p>
                 <p className="text-sm font-medium text-foreground/60">Tastes exactly the same.</p>
               </div>
@@ -106,9 +106,9 @@ export default function Home() {
       </section>
 
       {/* Featured Flavour / Anatomy */}
-      <section className="py-24 bg-foreground text-background">
+      <section className="py-12 md:py-24 bg-foreground text-background">
         <div className="container mx-auto px-4">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center">
             <motion.div
               initial="hidden"
               whileInView="visible"
@@ -129,7 +129,7 @@ export default function Home() {
               variants={staggerContainer}
               className="order-1 lg:order-2"
             >
-              <motion.h2 variants={fadeInUp} className="text-4xl md:text-5xl font-bold mb-6">
+              <motion.h2 variants={fadeInUp} className="text-3xl md:text-5xl font-bold mb-4 md:mb-6">
                 Anatomy of a <span className="text-primary font-display tracking-wide">Kooky</span> Cookie
               </motion.h2>
               <motion.p variants={fadeInUp} className="text-xl text-background/80 mb-8 leading-relaxed">
@@ -159,9 +159,9 @@ export default function Home() {
       </section>
 
       {/* Menu Teaser Grid */}
-      <section className="py-24 bg-muted/30">
+      <section className="py-12 md:py-24 bg-primary/10">
         <div className="container mx-auto px-4">
-          <div className="text-center max-w-2xl mx-auto mb-16">
+          <div className="text-center max-w-2xl mx-auto mb-8 md:mb-16">
             <h2 className="text-4xl font-bold mb-4">Current Obsessions</h2>
             <p className="text-lg text-foreground/70">
               Our flavours rotate, but the obsession remains. Every cookie is available in regular, GF, and Vegan.
@@ -195,8 +195,8 @@ export default function Home() {
                 <div className="p-6">
                   <h3 className="text-2xl font-bold mb-2">{cookie.name}</h3>
                   <div className="flex gap-2 mb-4">
-                    <span className="text-xs font-semibold px-2 py-1 bg-primary/20 text-primary-foreground rounded">GF</span>
-                    <span className="text-xs font-semibold px-2 py-1 bg-secondary/20 text-secondary-foreground rounded">V</span>
+                    <span className="text-xs font-bold px-2 py-1 bg-primary text-foreground rounded">GF</span>
+                    <span className="text-xs font-bold px-2 py-1 bg-secondary/30 text-foreground rounded">V</span>
                   </div>
                   <Button variant="ghost" className="w-full group-hover:bg-primary group-hover:text-foreground transition-colors">
                     View Details <ArrowRight className="w-4 h-4 ml-2" />
@@ -215,12 +215,12 @@ export default function Home() {
       </section>
 
       {/* How it Works / Shipping */}
-      <section className="py-24 bg-primary text-foreground relative overflow-hidden">
+      <section className="py-12 md:py-24 bg-primary text-foreground relative overflow-hidden">
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_120%,_rgba(255,255,255,0.4)_0%,_transparent_60%)] pointer-events-none"></div>
         <div className="container mx-auto px-4 relative z-10">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl md:text-5xl font-bold mb-6">How to get your hands on them</h2>
-            <p className="text-xl max-w-2xl mx-auto opacity-80">
+          <div className="text-center mb-8 md:mb-16">
+            <h2 className="text-3xl md:text-5xl font-bold mb-4 md:mb-6">How to get your hands on them</h2>
+            <p className="text-lg md:text-xl max-w-2xl mx-auto opacity-80">
               We ship nationwide, but we do it right. No stale cookies sitting in a warehouse.
             </p>
           </div>
@@ -251,9 +251,9 @@ export default function Home() {
       </section>
 
       {/* Social Proof */}
-      <section className="py-24 bg-background">
+      <section className="py-12 md:py-24 bg-primary/5">
         <div className="container mx-auto px-4 text-center">
-          <h2 className="text-4xl font-bold mb-16">Don't just take our word for it</h2>
+          <h2 className="text-3xl md:text-4xl font-bold mb-8 md:mb-16">Don't just take our word for it</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
               { text: "I legitimately cried. I haven't had a cookie this good since my Celiac diagnosis 5 years ago.", author: "Sarah M.", location: "Nashville, TN" },
@@ -274,7 +274,7 @@ export default function Home() {
       </section>
 
       {/* Instagram Section */}
-      <section className="py-24 bg-muted/20 border-t border-border">
+      <section className="py-12 md:py-24 bg-primary/20">
         <div className="container mx-auto px-4 text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -296,10 +296,10 @@ export default function Home() {
       </section>
 
       {/* CTA Bottom */}
-      <section className="py-32 bg-secondary text-background text-center relative overflow-hidden">
+      <section className="py-16 md:py-32 bg-secondary text-background text-center relative overflow-hidden">
         <div className="container mx-auto px-4 relative z-10">
-          <h2 className="text-5xl md:text-7xl font-display font-bold mb-8">Ready to get Kooky?</h2>
-          <p className="text-xl md:text-2xl mb-10 max-w-2xl mx-auto opacity-90">
+          <h2 className="text-4xl sm:text-5xl md:text-7xl font-display font-bold mb-5 md:mb-8">Ready to get Kooky?</h2>
+          <p className="text-lg md:text-2xl mb-8 md:mb-10 max-w-2xl mx-auto opacity-90">
             Join the Kooky Club newsletter to get the drop on new flavours, or order a box today.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">

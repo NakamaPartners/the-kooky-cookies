@@ -6,8 +6,8 @@ export function Footer() {
   return (
     <footer className="bg-foreground text-background pt-16 pb-8">
       <div className="container mx-auto px-4">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
-          <div className="col-span-1 md:col-span-1">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12 mb-10 md:mb-16">
+          <div className="col-span-2 md:col-span-1">
             <Link href="/">
               <span className="font-display font-semibold text-3xl tracking-tight text-background block mb-6">
                 kooky cookies
@@ -100,7 +100,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="border-t border-background/10 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
+        <div className="border-t border-primary/30 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-background/60 text-sm">
             © {new Date().getFullYear()} Kooky Cookies. All rights reserved.
           </p>

@@ -48,15 +48,15 @@ export default function Shop() {
   ];
 
   return (
-    <div className="w-full min-h-screen bg-background pt-12 pb-24">
+    <div className="w-full min-h-screen bg-primary/5 pt-8 pb-12 md:pb-24">
       <div className="container mx-auto px-4">
         
         {/* Header */}
-        <div className="max-w-3xl mb-16">
+        <div className="max-w-3xl mb-8 md:mb-16">
           <motion.h1 
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            className="text-5xl md:text-6xl font-bold mb-6 text-foreground"
+            className="text-4xl md:text-6xl font-bold mb-4 md:mb-6 text-foreground"
           >
             The <span className="text-secondary italic">Menu</span>
           </motion.h1>
@@ -83,7 +83,7 @@ export default function Shop() {
         </motion.div>
 
         {/* Product Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-10">
           {flavours.map((flavour, i) => (
             <motion.div
               key={flavour.id}
@@ -114,8 +114,8 @@ export default function Shop() {
                   {flavour.tags.filter(t => t === 'GF' || t === 'Vegan').map(tag => (
                     <span 
                       key={tag} 
-                      className={`text-xs font-bold px-2 py-1 rounded-md ${
-                        tag === 'GF' ? 'bg-primary/20 text-primary-foreground' : 'bg-secondary/20 text-secondary-foreground'
+                      className={`text-xs font-bold px-2.5 py-1 rounded-md ${
+                        tag === 'GF' ? 'bg-primary text-foreground' : 'bg-secondary/30 text-foreground'
                       }`}
                     >
                       {tag}
@@ -143,7 +143,7 @@ export default function Shop() {
           initial={{ opacity: 0, scale: 0.95 }}
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true }}
-          className="mt-24 bg-primary/20 rounded-[3rem] p-12 text-center border border-primary/30"
+          className="mt-12 md:mt-24 bg-primary/30 rounded-[2rem] md:rounded-[3rem] p-8 md:p-12 text-center border border-primary/40"
         >
           <h2 className="text-3xl md:text-4xl font-bold mb-4 text-foreground">Can't decide?</h2>
           <p className="text-lg text-foreground/80 mb-8 max-w-xl mx-auto">

@@ -7,15 +7,15 @@ import chocChunkBoxImg from "@assets/kooky/cookie_chocolate_chunk_box.jpg";
 
 export default function Corporate() {
   return (
-    <div className="w-full min-h-screen bg-background pt-12 pb-24">
+    <div className="w-full min-h-screen bg-primary/5 pt-8 pb-12 md:pb-24">
       <div className="container mx-auto px-4 max-w-6xl">
         
         {/* Hero */}
-        <div className="text-center mb-20">
+        <div className="text-center mb-10 md:mb-20">
           <motion.h1 
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            className="text-5xl md:text-7xl font-bold mb-6 text-foreground"
+            className="text-4xl sm:text-5xl md:text-7xl font-bold mb-4 md:mb-6 text-foreground"
           >
             Gifts That Don't <br /> <span className="text-primary italic">Suck.</span>
           </motion.h1>
@@ -29,7 +29,7 @@ export default function Corporate() {
           </motion.p>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start mb-24">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-start mb-12 md:mb-24">
           <motion.div 
             initial={{ opacity: 0, x: -30 }}
             animate={{ opacity: 1, x: 0 }}
@@ -68,13 +68,13 @@ export default function Corporate() {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.4 }}
-            className="bg-card border border-border p-8 md:p-12 rounded-[2rem] shadow-lg"
+            className="bg-card border border-border p-6 md:p-12 rounded-[1.5rem] md:rounded-[2rem] shadow-lg"
           >
             <h2 className="text-3xl font-bold mb-2">Request a Quote</h2>
-            <p className="text-foreground/60 mb-8">Fill out the details below and we'll get back to you within 24 hours.</p>
+            <p className="text-foreground/60 mb-6">Fill out the details below and we'll get back to you within 24 hours.</p>
             
             <form className="space-y-6" onSubmit={(e) => e.preventDefault()}>
-              <div className="grid grid-cols-2 gap-6">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 md:gap-6">
                 <div className="space-y-2">
                   <label className="text-sm font-semibold">First Name</label>
                   <input type="text" className="w-full bg-background border border-border rounded-xl px-4 py-3 focus:outline-none focus:border-primary transition-colors" placeholder="Jane" />

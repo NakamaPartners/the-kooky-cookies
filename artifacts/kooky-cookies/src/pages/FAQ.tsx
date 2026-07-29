@@ -32,22 +32,22 @@ export default function FAQ() {
   ];
 
   return (
-    <div className="w-full min-h-screen bg-background pt-12 pb-32">
+    <div className="w-full min-h-screen bg-primary/8 pt-8 pb-16 md:pb-32">
       <div className="container mx-auto px-4 max-w-3xl">
         
-        <div className="text-center mb-16">
+        <div className="text-center mb-8 md:mb-16">
           <motion.h1 
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            className="text-5xl md:text-6xl font-bold mb-6 text-foreground"
+            className="text-4xl md:text-6xl font-bold mb-4 md:mb-6 text-foreground"
           >
-            Frequently Asked <br /> <span className="text-secondary italic">Questions</span>
+            Frequently Asked <span className="text-secondary italic">Questions</span>
           </motion.h1>
           <motion.p 
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.1 }}
-            className="text-xl text-foreground/70"
+            className="text-lg md:text-xl text-foreground/70"
           >
             Everything you need to know before you take a bite.
           </motion.p>
@@ -57,7 +57,7 @@ export default function FAQ() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.2 }}
-          className="bg-card rounded-[2rem] p-8 md:p-12 shadow-sm border border-border"
+          className="bg-white/80 rounded-[1.5rem] md:rounded-[2rem] p-5 md:p-12 shadow-sm border border-primary/20"
         >
           <Accordion type="single" collapsible className="w-full space-y-4">
             {faqs.map((faq, i) => (
@@ -77,7 +77,7 @@ export default function FAQ() {
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
-          className="mt-16 text-center"
+          className="mt-8 md:mt-16 text-center"
         >
           <p className="text-foreground/60 mb-6">Still have a question? We're all ears.</p>
           <Button asChild variant="outline" className="rounded-full border-foreground/20 text-foreground hover:bg-foreground hover:text-background h-12 px-8">
